@@ -2,6 +2,8 @@
 
 > Премиальный цифровой крафт для создания резюме и персонального сайта-портфолио. Без нейрослопа, без градиентного мыла, без искусственных клише.
 
+🌐 **Онлайн-версия (Live Demo):** [https://odsdgyh.github.io/portfolio-maker/](https://odsdgyh.github.io/portfolio-maker/)
+
 [![React 19](https://img.shields.io/badge/React-19-blue.svg)](https://react.dev)
 [![Vite](https://img.shields.io/badge/Vite-6-646CFF.svg)](https://vitejs.dev)
 [![Tailwind CSS v4](https://img.shields.io/badge/Tailwind-v4-38B2AC.svg)](https://tailwindcss.com)

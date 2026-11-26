@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "pnpm --filter @cv/web dev",
     "build": "pnpm --filter @cv/web build",
-    "preview": "pnpm --filter @cv/web preview"
+    "preview": "pnpm --filter @cv/web preview",
+    "deploy": "pnpm build && node scripts/deploy.cjs"
   },
   "devDependencies": {
     "typescript": "^5.6.3"
