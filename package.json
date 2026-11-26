@@ -1,0 +1,13 @@
+{
+  "name": "cv-builder-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter @cv/web dev",
+    "build": "pnpm --filter @cv/web build",
+    "preview": "pnpm --filter @cv/web preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

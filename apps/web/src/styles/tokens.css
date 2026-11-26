@@ -1,0 +1,78 @@
+@import '@fontsource-variable/onest';
+@import '@fontsource/spectral/400.css';
+@import '@fontsource/spectral/500.css';
+@import '@fontsource/spectral/600.css';
+@import '@fontsource/spectral/600-italic.css';
+@import '@fontsource/geist-mono/500.css';
+
+:root {
+  /* Палитра (Светлая тема — крафтовая бумага) */
+  --desk: #F3EFEA;
+  --paper: #FAF8F5;
+  --surface: #FFFFFF;
+  --surface-raised: #FFFFFF;
+
+  --ink: #1C1917;
+  --ink-2: #57534E;
+  --ink-3: #8C857E;
+
+  --rule: #E7E2DA;
+  --rule-strong: #D3CBC0;
+
+  --terracotta: #C05638;
+  --terracotta-strong: #9E422A;
+  --terracotta-wash: #F9ECE8;
+
+  --diff-del: #A8382B;
+  --diff-del-wash: #FCEEEB;
+  --diff-add: #2D6A4F;
+  --diff-add-wash: #EEF6F2;
+  --amber-note: #92400E;
+
+  /* Шрифты */
+  --font-ui: 'Onest Variable', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-editorial: 'Spectral', Georgia, serif;
+  --font-mono: 'Geist Mono', monospace;
+
+  /* Радиусы */
+  --radius-0: 0px;
+  --radius-1: 3px;
+  --radius-2: 6px;
+  --radius-pill: 999px;
+
+  /* Тени (Строго одна физическая тень листа) */
+  --shadow-sheet: 0 1px 3px rgba(28, 25, 23, 0.05), 0 12px 28px -6px rgba(28, 25, 23, 0.12);
+  --shadow-drawer: -4px 0 24px rgba(28, 25, 23, 0.08);
+
+  color-scheme: light dark;
+  font-family: var(--font-ui);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+:root[data-theme='dark'] {
+  --desk: #121110;
+  --paper: #1A1816;
+  --surface: #22201D;
+  --surface-raised: #2B2824;
+
+  --ink: #F5F2ED;
+  --ink-2: #A8A29E;
+  --ink-3: #78716C;
+
+  --rule: #332F2B;
+  --rule-strong: #49433D;
+
+  --terracotta: #E07A5F;
+  --terracotta-strong: #F2957C;
+  --terracotta-wash: #2C1A15;
+
+  --diff-del: #E87063;
+  --diff-del-wash: #331816;
+  --diff-add: #74C69D;
+  --diff-add-wash: #162E23;
+  --amber-note: #FBBF24;
+
+  --shadow-sheet: 0 4px 12px rgba(0, 0, 0, 0.4), 0 16px 36px -8px rgba(0, 0, 0, 0.6);
+  --shadow-drawer: -4px 0 32px rgba(0, 0, 0, 0.5);
+}

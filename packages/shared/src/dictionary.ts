@@ -1,0 +1,65 @@
+export const POPULAR_POSITIONS = [
+  'Frontend-разработчик',
+  'Senior Frontend Engineer',
+  'Backend-разработчик',
+  'Fullstack Developer',
+  'Product Manager',
+  'Product Designer (UI/UX)',
+  'QA Automation Engineer',
+  'DevOps Engineer',
+  'Data Analyst',
+  'Data Scientist',
+  'System Administrator',
+  'Project Manager',
+  'Mobile Developer (React Native / Flutter)',
+  'iOS-разработчик',
+  'Android-разработчик',
+  'Marketing Lead',
+  'HR Generalist / Recruiter',
+  'Business Analyst',
+  'Account Manager',
+  'Technical Writer',
+];
+
+export const POPULAR_HARD_SKILLS = [
+  'TypeScript', 'JavaScript', 'React', 'Next.js', 'Vue.js', 'Nuxt', 'Node.js',
+  'NestJS', 'Express', 'Python', 'Django', 'FastAPI', 'Go (Golang)', 'Java',
+  'Spring Boot', 'PHP', 'Laravel', 'C#', '.NET Core', 'PostgreSQL', 'MySQL',
+  'MongoDB', 'Redis', 'Docker', 'Kubernetes', 'CI/CD', 'GitHub Actions',
+  'GitLab CI', 'Linux', 'Nginx', 'AWS', 'GCP', 'REST API', 'GraphQL', 'gRPC',
+  'Tailwind CSS', 'Figma', 'Jest', 'Playwright', 'Vitest', 'Cypress',
+  'Elasticsearch', 'Kafka', 'RabbitMQ', 'Terraform', 'WebSockets', 'HTML5/CSS3'
+];
+
+export const POPULAR_SOFT_SKILLS = [
+  'Техническое лидерство',
+  'Архитектурное проектирование',
+  'Наставничество (mentoring)',
+  'Управление сроками и декомпозиция',
+  'Кросс-функциональное взаимодействие',
+  'Решение проблем (Problem Solving)',
+  'Продуктовое мышление',
+  'Проведение технических интервью',
+  'Аналитический склад ума',
+  'Публичные выступления и демо',
+];
+
+export const STOP_WORDS_SLOP = [
+  'динамично развивающ',
+  'высококвалифицированн',
+  'стрессоустойчив',
+  'нацелен на результат',
+  'командный игрок',
+  'успешно реализовал',
+  'внёс существенный вклад',
+  'играл ключевую роль',
+  'широкий спектр задач',
+  'с нуля',
+  'отвечал за обеспечение',
+  'обладаю глубокими познаниями',
+  'легко обучаем',
+  'магия',
+  'волшебств',
+  'бустануть',
+  'апгрейд',
+];
